@@ -1,0 +1,5 @@
+# BEGIN AfricanTrove Coming Soon
+# Shows the coming-soon page at africantrove.com/ . Remove this block to bring back the WordPress homepage.
+RewriteEngine On
+RewriteRule ^$ /coming-soon/index.html [L]
+# END AfricanTrove Coming Soon

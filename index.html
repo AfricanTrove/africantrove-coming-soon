@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- AfricanTrove Coming Soon | v1.0.0 | design: Irene (Figma "AfricanTrove Build", Web View + Mobile View) -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfricanTrove | Technology Meets Tradition</title>
+<meta name="description" content="AfricanTrove is building a marketplace that connects African entrepreneurs with customers across borders, making it easier to discover, support and access authentic African products.">
+<meta property="og:title" content="AfricanTrove | The Future of African Commerce Is Being Built">
+<meta property="og:description" content="A new marketplace connecting African enterprise with the world. Become a founding vendor, partner with us, or get launch updates.">
+<meta property="og:image" content="https://africantrove.com/coming-soon/images/hero-3.jpg">
+<link rel="icon" href="/coming-soon/images/logo-icon.png">
+<link rel="preload" href="/coming-soon/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/coming-soon/styles.css?v=1.0.0">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="AfricanTrove home">
+      <img src="/coming-soon/images/logo-icon.png" alt="" width="44" height="44">
+      <span>AfricanTrove.com</span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#top">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#mission">Our Mission</a>
+      <a href="#community">Contact</a>
+    </nav>
+    <div class="join-menu" data-join>
+      <button class="btn btn-green join-toggle" type="button" aria-expanded="false" aria-haspopup="true">
+        Join the Movement <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="join-panel" role="menu">
+        <button type="button" role="menuitem" data-open="vendor">Become a Founding Vendor</button>
+        <button type="button" role="menuitem" data-open="partner">Investors &amp; Partners</button>
+        <button type="button" role="menuitem" data-open="updates">Get Launch Updates</button>
+      </div>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO SLIDER -->
+  <section class="hero-wrap" aria-roledescription="carousel" aria-label="AfricanTrove highlights">
+    <div class="hero">
+      <div class="slides">
+        <article class="slide is-active" aria-roledescription="slide" aria-label="1 of 4">
+          <div class="slide-text">
+            <h1>Be Part of the Future of African Commerce.</h1>
+            <p>We're building a marketplace that connects African businesses, entrepreneurs and products with customers across the world.</p>
+            <button class="btn btn-green btn-lg" type="button" data-open="vendor">Become a Founding Vendor</button>
+          </div>
+          <img class="slide-img" src="/coming-soon/images/hero-1.jpg" alt="Artisan weaving colourful thread on a hand loom">
+        </article>
+        <article class="slide" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
+          <div class="slide-text">
+            <h2>Take Your Business Beyond Borders.</h2>
+            <p>Are you an African entrepreneur, maker or business owner? Become one of our founding vendors.</p>
+            <button class="btn btn-green btn-lg" type="button" data-open="vendor" tabindex="-1">Become a Founding Vendor</button>
+          </div>
+          <img class="slide-img" src="/coming-soon/images/hero-2.jpg" alt="African entrepreneur with handmade products" loading="lazy">
+        </article>
+        <article class="slide" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
+          <div class="slide-text">
+            <h2>Discover Africa. Shop Without Borders.</h2>
+            <p>From handmade creations to everyday African essentials, get ready to discover products and businesses worth celebrating.</p>
+            <button class="btn btn-green btn-lg" type="button" data-open="vendor" tabindex="-1">Become a Founding Vendor</button>
+          </div>
+          <img class="slide-img" src="/coming-soon/images/hero-3.jpg" alt="Colourful African market stall" loading="lazy">
+        </article>
+        <article class="slide" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
+          <div class="slide-text">
+            <h2>Be Part of Our Journey Before Launch.</h2>
+            <p>Follow our progress, get exclusive updates and be among the first to know when AfricanTrove is ready to welcome you.</p>
+            <button class="btn btn-green btn-lg" type="button" data-open="vendor" tabindex="-1">Become a Founding Vendor</button>
+          </div>
+          <img class="slide-img" src="/coming-soon/images/hero-4.jpg" alt="Woman presenting African fashion" loading="lazy">
+        </article>
+      </div>
+      <div class="dots" role="tablist" aria-label="Choose slide">
+        <button type="button" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Slide 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + WHAT WE ARE BUILDING -->
+  <div class="pattern-band pattern-botanical">
+    <section class="container about" id="about">
+      <img class="about-img" src="/coming-soon/images/about-market.jpg" alt="Aerial view of a busy African fresh produce market">
+      <div class="about-text">
+        <span class="pill">About Us</span>
+        <h2 class="h-xl">Africa Has Something Worth Sharing With The World</h2>
+        <p class="lead">Across Africa, talented entrepreneurs and small businesses create products that deserve to be discovered beyond their immediate communities.</p>
+        <p class="lead">AfricanTrove is building a digital marketplace to help bring these businesses and their products closer to customers across the world.<br>Built around the belief that opportunity should travel.</p>
+      </div>
+    </section>
+
+    <section class="container building" id="building">
+      <div class="building-text">
+        <span class="pill">What we are building</span>
+        <h2 class="h-xl">A Marketplace With Africa at Its Heart.</h2>
+        <p class="lead">A thoughtful digital bridge between the people who make, the stories behind their work, and customers who value authenticity.</p>
+      </div>
+      <div class="cards">
+        <article class="photo-card" style="--img:url('images/card-discover.jpg')">
+          <h3>Discover African Products</h3>
+          <p>Help customers explore products from African entrepreneurs, artisans and small businesses.</p>
+        </article>
+        <article class="photo-card" style="--img:url('images/card-empower.jpg')">
+          <h3>Empower African Entrepreneurs</h3>
+          <p>Give businesses an opportunity to showcase their products and reach more customers.</p>
+        </article>
+        <article class="photo-card" style="--img:url('images/card-connect.jpg')">
+          <h3>Connect Across Borders</h3>
+          <p>Make it easier for customers within Africa and across the diaspora to discover and access African products.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- MISSION -->
+  <div class="pattern-band pattern-mudcloth">
+    <section class="container mission" id="mission">
+      <img class="mission-img" src="/coming-soon/images/mission-baskets.jpg" alt="Handwoven African baskets stacked at a market">
+      <div class="mission-card">
+        <span class="pill">Our Mission</span>
+        <h2>Paychecks Over Handouts.</h2>
+        <p>We believe in creating opportunities that allow African entrepreneurs to grow through their skills, creativity and businesses.</p>
+        <p>AfricanTrove is being built to support that vision by helping local businesses reach new customers and participate in a wider marketplace.</p>
+        <p class="values">Dignity · Ownership · Opportunity</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- COMMUNITY -->
+  <section class="community pattern-tribal" id="community">
+    <div class="container">
+      <div class="community-head">
+        <div>
+          <span class="pill pill-outline">Join the AfricanTrove Community</span>
+          <h2 class="h-xl">Be Part of What We’re Building</h2>
+        </div>
+        <p class="lead">AfricanTrove is preparing to open a new marketplace for African products and entrepreneurs. There is a place for you in the story.</p>
+      </div>
+      <div class="paths">
+        <article class="path">
+          <span class="tag">For Entrepreneurs</span>
+          <h3>Become a<br>Founding Vendor</h3>
+          <p>Are you an African entrepreneur or business owner? Express your interest and get updates about opportunities to sell on the platform.</p>
+          <button class="link-arrow" type="button" data-open="vendor">Register your Interest <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </article>
+        <article class="path">
+          <span class="tag">For Collaboration</span>
+          <h3>Investors &amp; Strategic Partners</h3>
+          <p>Interested in the future of African commerce? We welcome conversations with those who share our vision.</p>
+          <button class="link-arrow" type="button" data-open="partner">Let’s Connect <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </article>
+        <article class="path">
+          <span class="tag">For Those Curious</span>
+          <h3>Future<br>Customers</h3>
+          <p>Be among the first to hear when AfricanTrove is ready. Receive updates about our progress and upcoming launch.</p>
+          <button class="link-arrow" type="button" data-open="updates">Get Launch Updates <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container cta-inner">
+      <h2>The Future of African Commerce Is Being Built.</h2>
+      <p>Join us as we connect African creativity, entrepreneurship and opportunity with the world.</p>
+      <div class="join-menu join-up" data-join>
+        <button class="btn btn-green join-toggle" type="button" aria-expanded="false" aria-haspopup="true">
+          Join the Movement <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="join-panel" role="menu">
+          <button type="button" role="menuitem" data-open="vendor">Become a Founding Vendor</button>
+          <button type="button" role="menuitem" data-open="partner">Investors &amp; Partners</button>
+          <button type="button" role="menuitem" data-open="updates">Get Launch Updates</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="#top"><img src="/coming-soon/images/logo-icon.png" alt="" width="44" height="44"><span>AfricanTrove.com</span></a>
+      <p>Technology meets tradition. A new marketplace connecting African enterprise with the world.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="#about">About Us</a>
+      <a href="#building">Our Vendors</a>
+      <button type="button" data-open="vendor">Become a Vendor</button>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <button type="button" data-open="partner">Investors &amp; Partners</button>
+      <a href="#community">Contact</a>
+      <button type="button" data-open="updates">Launch Update</button>
+    </div>
+    <div class="footer-col">
+      <h4>Social</h4>
+      <a href="#" data-social="instagram" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" data-social="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#" data-social="facebook" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <div class="container copyright">© 2026 AfricanTrove. All rights reserved.</div>
+</footer>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="#" data-whatsapp target="_blank" rel="noopener" aria-label="Chat with AfricanTrove on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#25D366"/><path fill="#fff" d="M22.6 18.9c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.7.1-.3 0-.5 0-.7l-1.1-2.7c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.4 3.6 1.5 3.8c.2.2 2.7 4.1 6.5 5.7 3.2 1.3 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.1-.4-.2-.8-.4z"/></svg>
+  <span>Need Help?</span>
+</a>
+
+<!-- MODALS -->
+<div class="modal" id="modal-vendor" role="dialog" aria-modal="true" aria-labelledby="vendor-title" hidden>
+  <div class="modal-box">
+    <button class="modal-close" type="button" aria-label="Close" data-close>&times;</button>
+    <form class="af-form" data-form="Founding Vendor" data-success="movement" novalidate>
+      <h2 id="vendor-title">Bring your Business to AfricanTrove.</h2>
+      <p class="form-intro">Tell us a little about you and what you create. We’ll keep you informed as our vendor community takes shape.</p>
+      <div class="grid2">
+        <label class="field"><span>Full Name <i>*</i></span><input name="full_name" type="text" required autocomplete="name" placeholder="Your full name"></label>
+        <label class="field"><span>Business Name <i>*</i></span><input name="business_name" type="text" required autocomplete="organization" placeholder="Your business name"></label>
+        <label class="field"><span>Email Address <i>*</i></span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+        <label class="field"><span>Phone Number <i>*</i></span><input name="phone" type="tel" required autocomplete="tel" placeholder="+234 ..."></label>
+        <label class="field"><span>City <i>*</i></span><input name="city" type="text" required autocomplete="address-level2" placeholder="Your city"></label>
+        <label class="field"><span>Country <i>*</i></span><input name="country" type="text" required autocomplete="country-name" placeholder="Your country"></label>
+      </div>
+      <label class="field"><span>Select Business Category <i>*</i></span>
+        <select name="category" required>
+          <option value="">Select category</option>
+          <option>Food</option><option>Accessories</option><option>Groceries</option><option>Books</option><option>Fabrics</option><option>Textiles</option><option>Fashion</option><option>Clothing</option><option>Arts &amp; Crafts</option><option>Beauty</option><option>Home &amp; Living</option><option>Gifts</option><option>Souvenirs</option><option>Leather Goods</option>
+        </select>
+      </label>
+      <label class="field"><span>Short Business Description (Optional)</span><textarea name="description" rows="4" placeholder="Give a short description about your business"></textarea></label>
+      <p class="req-note">Fields with <i>*</i> must be completed as they are requirements to join AfricanTrove.</p>
+      <button class="btn btn-green btn-block" type="submit">Submit Your Interest</button>
+      <p class="privacy">By submitting this form, you agree to our Privacy Policy. We will use your information to contact you about AfricanTrove.</p>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="modal-partner" role="dialog" aria-modal="true" aria-labelledby="partner-title" hidden>
+  <div class="modal-box">
+    <button class="modal-close" type="button" aria-label="Close" data-close>&times;</button>
+    <form class="af-form" data-form="Investors & Partners" data-success="movement" novalidate>
+      <h2 id="partner-title">Let’s build new pathways together.</h2>
+      <p class="form-intro">We welcome thoughtful conversations with organisations and people aligned with the future of African commerce.</p>
+      <div class="grid2">
+        <label class="field"><span>Full Name <i>*</i></span><input name="full_name" type="text" required autocomplete="name" placeholder="Your full name"></label>
+        <label class="field"><span>Organization Name <i>*</i></span><input name="organization" type="text" required autocomplete="organization" placeholder="Organisation name"></label>
+        <label class="field"><span>Email Address <i>*</i></span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+        <label class="field"><span>Country <i>*</i></span><input name="country" type="text" required autocomplete="country-name" placeholder="Your country"></label>
+      </div>
+      <label class="field"><span>Type of Enquiry <i>*</i></span>
+        <select name="enquiry" required>
+          <option value="">Select an enquiry</option>
+          <option>Investment</option><option>Strategic Partnership</option><option>Media</option><option>Others</option>
+        </select>
+      </label>
+      <label class="field"><span>Message (Optional)</span><textarea name="message" rows="4" placeholder="Share more with us..."></textarea></label>
+      <p class="req-note">Fields with <i>*</i> must be completed.</p>
+      <button class="btn btn-green btn-block" type="submit">Submit Your Interest</button>
+      <p class="privacy">By submitting this form, you agree to our Privacy Policy. We will use your information to contact you about AfricanTrove.</p>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="modal-updates" role="dialog" aria-modal="true" aria-labelledby="updates-title" hidden>
+  <div class="modal-box modal-narrow">
+    <button class="modal-close" type="button" aria-label="Close" data-close>&times;</button>
+    <form class="af-form" data-form="Launch Updates" data-success="list" novalidate>
+      <h2 id="updates-title">Be Part of Our Journey.</h2>
+      <p class="form-intro">Follow our progress, get exclusive updates and be among the first to know when AfricanTrove launches.</p>
+      <label class="field"><span>Full Name <i>*</i></span><input name="full_name" type="text" required autocomplete="name" placeholder="Your full name"></label>
+      <label class="field"><span>Email Address <i>*</i></span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+      <label class="check"><input name="consent" type="checkbox" required value="yes"><span>I agree to receive AfricanTrove news, product updates and launch announcements by email. I understand I can unsubscribe at any time.</span></label>
+      <button class="btn btn-green btn-block" type="submit">Subscribe to our Newsletter</button>
+      <p class="privacy">By submitting this form, you agree to our Privacy Policy. We will use your information to contact you about AfricanTrove.</p>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="modal-success" role="dialog" aria-modal="true" aria-labelledby="success-title" hidden>
+  <div class="modal-box success-box">
+    <svg class="success-icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#21AA3A"/><path d="m18 33 9 9 19-20" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h2 id="success-title">Thanks for joining the movement</h2>
+    <p id="success-text">Your information has been collected. AfricanTrove will contact you as soon as possible.</p>
+    <button class="btn btn-green btn-block" type="button" data-close>Return to the website</button>
+  </div>
+</div>
+
+<script src="/coming-soon/main.js?v=1.0.0"></script>
+</body>
+</html>
