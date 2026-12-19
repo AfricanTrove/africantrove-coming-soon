@@ -1,4 +1,4 @@
-/* AfricanTrove Coming Soon | v1.0.2 */
+/* AfricanTrove Coming Soon | v1.0.3 */
 (function () {
   "use strict";
 
