@@ -203,3 +203,20 @@ body.modal-open{overflow:hidden}
   .whatsapp{right:16px;bottom:16px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* v1.0.1 mobile fixes: large phone text sizes */
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+.mission>*,.about>*,.paths>*,.community-head>*,.slide>*{min-width:0}
+.mission-card h2,.slide h1,.slide h2,.h-xl,.cta h2{overflow-wrap:break-word}
+@media (max-width:820px){
+  .header-inner{gap:12px}
+  .brand{min-width:0;flex:1 1 auto;gap:8px;font-size:clamp(14px,4.4vw,18px)}
+  .brand img{width:32px;height:32px}
+  .brand span,.brand strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .brand img{flex-shrink:0}
+  .nav-toggle{flex-shrink:0}
+}
+/* keep "Handouts." on one line at any phone text size */
+.mission-card{container-type:inline-size}
+@supports (font-size:1cqi){.mission-card h2{font-size:min(clamp(48px,6.67vw,96px),19cqi)}}
+@media (max-width:820px){@supports not (font-size:1cqi){.mission-card h2{font-size:clamp(30px,11vw,48px)}}}
