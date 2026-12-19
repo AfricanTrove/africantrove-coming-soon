@@ -220,3 +220,12 @@ html,body{overflow-x:hidden}
 .mission-card{container-type:inline-size}
 @supports (font-size:1cqi){.mission-card h2{font-size:min(clamp(48px,6.67vw,96px),19cqi)}}
 @media (max-width:820px){@supports not (font-size:1cqi){.mission-card h2{font-size:clamp(30px,11vw,48px)}}}
+/* v1.0.2: stop the page jumping */
+/* all slides share one cell, so the hero is always as tall as the tallest slide */
+.slides{display:grid;height:auto}
+.slide,.slide.is-active{position:relative;inset:auto;grid-area:1/1}
+/* keep the scrollbar space when a form opens, so the page doesn't shift sideways */
+html{scrollbar-gutter:stable}
+/* section links land below the sticky header */
+main [id]{scroll-margin-top:96px}
+@media (max-width:820px){main [id]{scroll-margin-top:80px}}

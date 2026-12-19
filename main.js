@@ -1,4 +1,4 @@
-/* AfricanTrove Coming Soon | v1.0.1 */
+/* AfricanTrove Coming Soon | v1.0.2 */
 (function () {
   "use strict";
 
@@ -85,26 +85,27 @@
 
   /* ===== Modals ===== */
   var lastFocus = null, openModalEl = null;
-  function openModal(id) {
+  function openModal(id, variant) {
     if (id === "vendor-menu") { // mobile: scroll to the three paths
       header.classList.remove("nav-open"); navT.setAttribute("aria-expanded", "false");
       document.getElementById("community").scrollIntoView(); return;
     }
     var m = document.getElementById("modal-" + id); if (!m) return;
+    var vf = $(".af-form", m); if (vf) vf.setAttribute("data-variant", variant || "");
     closeMenus(null);
     if (openModalEl) openModalEl.hidden = true; else lastFocus = document.activeElement;
     m.hidden = false; openModalEl = m; document.body.classList.add("modal-open");
     m.scrollTop = 0;
     var f = $("input,select,textarea,button:not(.modal-close)", m) || $(".modal-close", m);
-    setTimeout(function () { f.focus(); }, 30);
+    setTimeout(function () { try { f.focus({ preventScroll: true }); } catch (e) { f.focus(); } }, 30);
   }
   function closeModal() {
     if (!openModalEl) return;
     openModalEl.hidden = true; openModalEl = null; document.body.classList.remove("modal-open");
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) { lastFocus.focus(); } }
   }
   document.addEventListener("click", function (e) {
-    var o = e.target.closest("[data-open]"); if (o) { e.preventDefault(); openModal(o.getAttribute("data-open")); return; }
+    var o = e.target.closest("[data-open]"); if (o) { e.preventDefault(); openModal(o.getAttribute("data-open"), o.getAttribute("data-variant")); return; }
     if (e.target.closest("[data-close]")) { closeModal(); return; }
     if (e.target.classList && e.target.classList.contains("modal")) closeModal();
   });
@@ -150,7 +151,8 @@
       var ok = true, first = null;
       fields.forEach(function (f) { if (!check(f)) { ok = false; first = first || f; } });
       if (!ok) { first.focus(); return; }
-      var data = { form: form.getAttribute("data-form"), page: location.href, submitted_at: new Date().toISOString() };
+      var variant = form.getAttribute("data-variant");
+      var data = { form: form.getAttribute("data-form") + (variant ? " - " + variant : ""), page: location.href, submitted_at: new Date().toISOString() };
       fields.forEach(function (f) { data[f.name] = f.type === "checkbox" ? f.checked : f.value.trim(); });
       var btn = $("button[type=submit]", form), label = btn.textContent;
       btn.disabled = true; btn.textContent = "Sending...";
